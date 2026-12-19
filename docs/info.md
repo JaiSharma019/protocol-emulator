@@ -1,4 +1,4 @@
-<!---
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/80382732-4eda-48df-a8d7-7ad28bac7702" /><!---
 
 This file is used to generate your project datasheet. Please fill in the information below and delete any unused
 sections.
@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+A small programmable engine that can be programmed in firmware to emulate serial protocols such as UART, SPI and I2C. Architecture details will be added as the design is built.
 
 ## How to test
 
-Explain how to use your project
+Testing instructions will be added as the design is built.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None yet. The Tiny Tapeout demo board and Pmod peripherals will be used for protocol demos.
