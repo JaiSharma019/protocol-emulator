@@ -1,4 +1,4 @@
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/80382732-4eda-48df-a8d7-7ad28bac7702" /><!---
+<!---
 
 This file is used to generate your project datasheet. Please fill in the information below and delete any unused
 sections.
